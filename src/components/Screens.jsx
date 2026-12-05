@@ -7,6 +7,9 @@ import { useEffect, useRef, useState } from "react";
 const SHOTS = [
   { id: "queue", label: "Queue", caption: "Every lead that needs you, one at a time: who they are, what they said, and why they fit." },
   { id: "agent", label: "Agent", caption: "Ask in plain words. It researches, checks with your team, and asks before sending anything." },
+  { id: "whatsapp", label: "WhatsApp", caption: "It reads the groups you pick, flags the messages worth answering, and drafts the reply." },
+  { id: "instagram", label: "Instagram", caption: "Your Instagram DMs and comments, answered from the same desk." },
+  { id: "x", label: "X", caption: "It watches the people you follow on X and drafts replies that add something. You press Reply." },
   { id: "leads", label: "Leads", caption: "The whole pipeline: stages, who holds each person, and when to follow up." },
   { id: "knowledge-base", label: "Knowledge base", caption: "Your offers, case studies and objections. The agent only claims what's in here." },
 ];
