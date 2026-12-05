@@ -85,7 +85,7 @@ export default function App() {
         <nav className="nav__inner" aria-label="Sections">
           <a className="nav__brand" href="#top">
             <img src="/assets/logo.svg" alt="" width="18" height="18" />
-            outreach.manul.si
+            <span className="nav__name">outreach.manul.si</span>
           </a>
           <div className="nav__links">
             {NAV.map((n) => (

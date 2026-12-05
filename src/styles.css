@@ -763,13 +763,35 @@ details p {
   :root {
     --gutter: 16px;
   }
+  /* just the logo on phones, with the sections beside it on one line */
+  .nav__name {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    white-space: nowrap;
+  }
+  .nav__inner {
+    flex-wrap: nowrap;
+    gap: 14px;
+  }
   .nav__links {
-    flex-basis: 100%;
     justify-content: space-between;
     gap: 8px;
+    flex-wrap: nowrap;
+    min-width: 0;
   }
   .downloads {
     grid-template-columns: 1fr;
+  }
+}
+/* the smallest phones: the sections wrap rather than run off the edge */
+@media (max-width: 380px) {
+  .nav__links {
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    gap: 2px 14px;
   }
 }
 @media (max-width: 700px) {
