@@ -187,6 +187,48 @@ export default function App() {
           </ol>
         </section>
 
+        {/* ───────────── claude */}
+        <section id="claude">
+          <h2 data-perch>use it from claude</h2>
+          <p>
+            already work in Claude Code? add the Outreach plugin and ask Claude in plain words. it uses your lead list, mailbox,
+            knowledge base and LinkedIn through the app, and every send still waits for your yes in Outreach.
+          </p>
+          <video
+            className="video"
+            src="/video/outreach-with-claude.mp4"
+            poster="/video/outreach-with-claude.jpg"
+            controls
+            playsInline
+            preload="none"
+            width="1920"
+            height="1080"
+            aria-label="Video: how to connect Outreach to Claude Code and use it"
+          />
+          <ol className="steps">
+            <li>
+              <span className="n">1</span>
+              <span>
+                <b>open Outreach</b> and finish setup. keep it open while you use Claude.
+              </span>
+            </li>
+            <li>
+              <span className="n">2</span>
+              <span>
+                <b>add the plugin</b> to Claude Code:
+                <code className="cmd">claude plugin marketplace add hormuz-labs/manul-site</code>
+                <code className="cmd">claude plugin install outreach@manul</code>
+              </span>
+            </li>
+            <li>
+              <span className="n">3</span>
+              <span>
+                <b>check it's connected</b> with <code>/mcp</code>, then ask: “which of my leads replied and need a follow-up?”
+              </span>
+            </li>
+          </ol>
+        </section>
+
         {/* ───────────── privacy */}
         <section id="privacy">
           <h2 data-perch>your data stays yours</h2>

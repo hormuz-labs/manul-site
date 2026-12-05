@@ -1,0 +1,12 @@
+{
+  "name": "manul",
+  "owner": { "name": "Manul", "email": "hello@manul.si" },
+  "description": "Outreach by Manul, for Claude.",
+  "plugins": [
+    {
+      "name": "outreach",
+      "source": "./claude-plugin",
+      "description": "Use the Outreach app from Claude: leads, email, knowledge base, LinkedIn and Instagram."
+    }
+  ]
+}
