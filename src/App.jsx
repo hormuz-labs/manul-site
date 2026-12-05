@@ -3,6 +3,7 @@ import { Brand } from "./components/Brands.jsx";
 import { Butterflies } from "./components/Butterflies.jsx";
 import { Flow } from "./components/Flow.jsx";
 import { Meadow } from "./components/Meadow.jsx";
+import { Screens } from "./components/Screens.jsx";
 import { CONTACT_EMAIL, LINKS } from "./links.js";
 
 const NAV = [
@@ -132,49 +133,8 @@ export default function App() {
             <p>it remembers who's been contacted, by whom, and when to follow up. nobody falls through the cracks, and nobody gets the same message twice.</p>
           </blockquote>
 
-          {/* three little app scenes, in place of photos */}
-          <ul className="tiles" aria-label="What Outreach looks like at work">
-            <li className="tile">
-              <div className="tile__screen" data-perch>
-                <span className="chip">Agent</span>
-                <span className="bubble bubble--me">find 10 heads of data at Series A startups in Singapore</span>
-                <span className="bubble">found 10, checked against your team, added with notes. drafts ready for you to approve.</span>
-                <span className="approve">
-                  <i />
-                  Approve <i className="ghost" />
-                  Edit
-                </span>
-              </div>
-              <span className="tile__caption">the agent researches, you approve</span>
-            </li>
-            <li className="tile">
-              <div className="tile__screen" data-perch>
-                <span className="chip">Queue</span>
-                {[
-                  ["Ana Novak", "follow up", "due", ""],
-                  ["Ravi Menon", "replied", "", "b2"],
-                  ["Lea Chen", "new", "new", "b3"],
-                  ["Tom Okafor", "contacted", "", "b4"],
-                ].map(([name, tag, kind, dot]) => (
-                  <span key={name} className="row">
-                    <b className={dot} />
-                    {name}
-                    <em className={`tag${kind ? ` tag--${kind}` : ""}`}>{tag}</em>
-                  </span>
-                ))}
-              </div>
-              <span className="tile__caption">every lead, one queue</span>
-            </li>
-            <li className="tile tile--wa">
-              <div className="tile__screen" data-perch>
-                <span className="chip chip--wa">WhatsApp</span>
-                <span className="bubble">“looking for a freelance dev to build an AI agent, paid contract”</span>
-                <span className="score">worth answering · 92</span>
-                <span className="bubble bubble--me">happy to help — I've built two of these. want a quick call?</span>
-              </div>
-              <span className="tile__caption">spots leads in your groups</span>
-            </li>
-          </ul>
+          {/* the real app, with demo data */}
+          <Screens />
         </section>
 
         {/* ───────────── features */}
