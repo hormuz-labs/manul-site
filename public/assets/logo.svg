@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="100 100 824 824" role="img" aria-label="Outreach">
+  <rect x="100" y="100" width="824" height="824" rx="185" fill="#1F3BFF"/>
+  <g stroke-linejoin="round" stroke-width="30">
+    <path d="M739 309 L480.5 567.5 L574.5 779 Z" fill="#FFD60A" stroke="#FFD60A"/>
+    <path d="M739 309 L269 473.5 L480.5 567.5 Z" fill="#FFFFFF" stroke="#FFFFFF"/>
+  </g>
+</svg>

@@ -1,23 +1,34 @@
-# agentshot.si
+# outreach.manul.si
 
-The website for [AgentShot](https://github.com/hormuz-labs/agentshot), the agentic video editor. Astro, static, no framework JS: the only script is the hero demo (`src/components/Demo.astro`), a working miniature of AgentShot's editor.
-
-The look is the steppe the manul lives on: a cream page where every section sits on its own painting (seven in `public/paint/`, made for this site, each loaded only when its panel comes near and drifting a little slower than the page), white sheets over them for reading, dark pill buttons, and the app's amber for what Manul does. Type is Albert Sans, with IBM Plex Mono for commands and timecodes.
-
-Scrolling tells part of the story: the line under the hero fills in letter by letter, and the readout pins and steps through its six tracks. That happens only on screens at least 900 × 620 and never with reduced motion, where both are plain static sections. The hero sizes the editor to the window so all of it is on the first screen.
-
-The motion tiles play small silent previews from `public/motion/` (768 px, 30 fps, about 0.5 MB each), made from the gallery's full videos with `ffmpeg -i in.mp4 -an -vf fps=30,scale=768:-2 -c:v libx264 -crf 27 -preset slow -movflags +faststart out.mp4`; clicking one opens the full video, with sound, from Manul's bucket.
-
-The demo inside keeps the app's own look (warm paper, amber, a serif for the agent's replies) and its project tree, so it looks and works like Manul really does.
+The landing page for **Outreach by Manul**, the desktop outreach desk (macOS, Windows, Linux), sold as a lifetime deal on AppSumo. React + Vite, no other runtime dependencies; it builds to static files that any host can serve.
 
 ```bash
 npm install
-npm run dev          # http://localhost:4321
-npm run build        # → dist/
-node test/demo.mjs   # clicks through the demo in Chrome, screenshots each stage to /tmp/manul-site-shots
-node test/sizes.mjs  # checks 18 screen sizes, phone to 2560 wide, for anything spilling off screen
+npm run dev       # http://localhost:5180
+npm run build     # static site in dist/
+npm run preview   # serve dist/ locally
 ```
 
-Deployed by Cloudflare Pages on every push to `main` (build `npm run build`, output `dist`).
+## Before launch
 
-The demo clips in `public/demo/` are real edits (ffmpeg) of "Manul Timofey" by the Moscow Zoo, [CC BY 4.0](https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B0%D0%BD%D1%83%D0%BB_%D0%A2%D0%B8%D0%BC%D0%BE%D1%84%D0%B5%D0%B9_%D0%BD%D0%B0_%D1%80%D0%B0%D0%B7%D0%B6%D0%B8%D1%80%D0%BE%D0%B2%D0%BA%D0%B5.webm).
+Fill in `src/links.js`:
+
+- `appsumo`: the deal page. Until it's set, the deal buttons scroll to the deal section and a line says the page goes live at launch.
+- `mac`, `windows`, `linux`: the installers. Until they're set, the download cards point at the download section. The "Download" button picks the visitor's system.
+- `CONTACT_EMAIL`: currently `hello@manul.si`.
+
+## Hosting (Cloudflare Pages, or any static host)
+
+- Build command: `npm run build`
+- Output directory: `dist`
+- Custom domain: `outreach.manul.si`
+
+## How it's put together
+
+- `src/App.jsx`: the page. `[h] [f] [p] [d] [q]` jump to sections from the keyboard.
+- `src/components/Butterflies.jsx`: five painted butterflies (`public/butterflies/`) whose wings flap in 3D. They wander at random, jink, bob with each wingbeat, land on anything marked `data-perch` (the title, buttons, tiles, headings), rest with slow wingbeats and fly off; they shy away from the cursor.
+- `src/components/Meadow.jsx`: the scene at the bottom right. A painting (`public/scene/meadow.webp`) with two short clips of the boy (`intro.mp4` when it scrolls into view, `hover.mp4` when you point at or tap him), shown through `mask.png` so only the parts that move are replaced. Every clip starts and ends on the painting's pose, and is colour-matched to it. A paper plane (the Outreach logo) flies off his laptop on a random curve, nose first.
+- `src/styles.css`: Open Runde (`public/assets/fonts/`, SIL Open Font License, `OFL.txt`), 14px with a 1.7 line height, warm off-white paper.
+- Everything moving is decorative and turns off with the system's reduced-motion setting.
+
+The butterflies, the meadow painting and the clips are original artwork made for Outreach.
