@@ -771,11 +771,6 @@ details p {
     gap: 2px 14px;
   }
 }
-@media (max-width: 700px) {
-  .butterfly:nth-child(n + 3) {
-    display: none;
-  }
-}
 
 
 @media (prefers-reduced-motion: reduce) {

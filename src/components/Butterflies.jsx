@@ -14,13 +14,19 @@ import { useEffect, useRef } from "react";
 // - they shy away from the cursor, and one resting near it takes off.
 // Purely decorative: nothing to click, hidden from screen readers, off with reduced motion.
 
-// The first two also fly on phones.
-const SPECIES = ["pink", "monarch", "blue", "swallowtail", "tortoiseshell", "pink", "blue"];
+// All seven fly on phones too. "red" is the blue one, recoloured scarlet.
+const SPECIES = ["pink", "monarch", "blue", "swallowtail", "tortoiseshell", "pink", "red"];
 
 // Where they may land: buttons and things that look like them, plus headings and the title.
 const PERCHES = "[data-perch], .btn, button, .screens__tab, .downloads a, .nav__links a, .nav__brand, summary, .brand, h2, h3, .list b, .steps .n, .quote, .screens__caption";
-const SPACE = 210; // how close two may come before they turn apart
-const PERCH_SPACE = 150; // no landing this close to another butterfly or its landing spot
+// How close two may come before they turn apart, and how near another a landing spot may be.
+// Both shrink on small screens so seven still fit: 210 and 150 on a laptop, about 160 and 130 on a phone.
+let SPACE = 210;
+let PERCH_SPACE = 150;
+const fitSpacing = (count) => {
+  SPACE = Math.max(130, Math.min(210, Math.sqrt((window.innerWidth * window.innerHeight) / count) * 0.75));
+  PERCH_SPACE = Math.min(150, SPACE * 0.8);
+};
 
 const rand = (a, b) => a + Math.random() * (b - a);
 const TAU = Math.PI * 2;
@@ -103,7 +109,8 @@ export function Butterflies() {
     };
 
     flies = refs.current.filter(Boolean).map((el, i) => {
-      const size = rand(26, 42);
+      const small = window.innerWidth < 700;
+      const size = small ? rand(22, 32) : rand(26, 42);
       el.style.width = el.style.height = `${size}px`;
       return {
         el,
@@ -115,7 +122,7 @@ export function Butterflies() {
         heading: rand(0, TAU),
         turn: 0,
         speed: rand(45, 75),
-        cruise: rand(45, 80),
+        cruise: small ? rand(38, 62) : rand(45, 80), // a little slower on a small screen
         phase: rand(0, TAU),
         goal: { x: 0, y: 0 },
         perch: null,
@@ -140,6 +147,7 @@ export function Butterflies() {
       const dt = Math.min(0.05, (now - last) / 1000);
       last = now;
       const w = W();
+      fitSpacing(flies.length || 1); // follows rotation and window resizes
       const h = H();
       for (const b of flies) {
         if (w < 50 || h < 50) break;
