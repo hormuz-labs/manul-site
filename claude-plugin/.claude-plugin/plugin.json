@@ -2,8 +2,8 @@
   "name": "outreach",
   "version": "0.2.0",
   "description": "Use Outreach by Manul from Claude: your lead list, your mailbox, the knowledge base, the app's LinkedIn window and Instagram, plus its outreach skills. The Outreach app must be installed and set up.",
-  "author": { "name": "Manul", "email": "hello@manul.si", "url": "https://outreach.manul.si" },
-  "homepage": "https://outreach.manul.si",
+  "author": { "name": "Manul", "email": "hello@manul.si", "url": "https://wavely.manul.si" },
+  "homepage": "https://wavely.manul.si",
   "skills": "./agent-skills/",
   "mcpServers": {
     "outreach": {

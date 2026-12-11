@@ -1,6 +1,6 @@
 # Outreach for Claude (plugin)
 
-Use [Outreach by Manul](https://outreach.manul.si) from Claude Code. Claude gets the same tools as the app's own agent, with the same rules and approvals:
+Use [Wavely by Manul](https://wavely.manul.si) from Claude Code. Claude gets the same tools as the app's own agent, with the same rules and approvals:
 
 - your lead list (`outreach_*`)
 - your mailbox (`email_*`)

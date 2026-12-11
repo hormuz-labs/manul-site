@@ -21,7 +21,7 @@ Fill in `src/links.js`:
 
 - Build command: `npm run build`
 - Output directory: `dist`
-- Custom domain: `wavely.manul.si` (`outreach.manul.si` redirects here)
+- Custom domain: `wavely.manul.si`
 
 ## How it's put together
 
