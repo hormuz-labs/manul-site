@@ -310,6 +310,8 @@ export default function App() {
             <img src="/assets/logo.svg" alt="" width="14" height="14" /> Wavely <span className="muted">by Manul</span>
           </span>
           <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>
+          <a href="/privacy">privacy</a>
+          <a href="/terms">terms</a>
           <a href="https://manul.si">manul.si</a>
           <span className="muted">© {new Date().getFullYear()} Manul</span>
         </div>
