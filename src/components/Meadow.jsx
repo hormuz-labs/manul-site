@@ -9,7 +9,7 @@ import { useEffect, useRef, useState } from "react";
 //   swapping between painting and clip is seamless;
 // - a hover zone of the same outline, and the paper plane he sends from his laptop.
 // intro plays once on load; hover plays when you point at (or tap) him.
-// Original artwork made for Outreach. Purely decorative.
+// Original artwork made for Outreach (now Wavely). Purely decorative.
 
 /** Where the clips sit on the painting, in % of the painting (left, top, width, height). */
 const CLIP_BOX = { left: 62.5, top: 0, width: 27.3438, height: 64.0732 };
@@ -190,8 +190,8 @@ export function Meadow() {
 
         {/* the paper plane from his laptop */}
         <svg ref={plane} className="plane" viewBox="269 309 470 470" aria-hidden="true">
-          <path d="M739 309 L480.5 567.5 L574.5 779 Z" fill="#FFD60A" />
-          <path d="M739 309 L269 473.5 L480.5 567.5 Z" fill="#1F3BFF" />
+          <path d="M739 309 L480.5 567.5 L574.5 779 Z" fill="#2B0A3D" />
+          <path d="M739 309 L269 473.5 L480.5 567.5 Z" fill="#FF2D78" />
         </svg>
       </div>
     </div>

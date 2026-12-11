@@ -1,4 +1,4 @@
-/* Outreach by Manul — outreach.manul.si
+/* Wavely by Manul — wavely.manul.si
    Type and spacing follow a quiet, single-column personal-site look: Open Runde at 14px,
    1.7 line height, a slight negative tracking; warm off-white paper, zinc greys for text. */
 
@@ -23,7 +23,7 @@
 
 :root {
   color-scheme: light;
-  --paper: #faf9f7;
+  --paper: #faf8f9;
   --ink: #09090b; /* titles */
   --text: #2f2f35; /* body */
   --soft: #3b3b42;
@@ -31,8 +31,8 @@
   --faint: #a1a1aa;
   --line: #e7e5e1;
   --card: #ffffff;
-  --blue: #1f3bff; /* the logo's blue */
-  --sun: #ffd60a; /* the logo's yellow */
+  --blue: #d9135f; /* Wavely's pink, as the app uses it on white */
+  --sun: #ff9ec2; /* a lighter pink, for the second accent */
   --li: #0a66c2;
   --wa: #1f9d55;
   --ig: #d62976;
@@ -404,38 +404,9 @@ b {
     0 1px 2px rgb(0 0 0 / 5%),
     0 24px 60px -20px rgb(30 25 10 / 22%);
 }
-.window__bar {
-  display: flex;
-  align-items: center;
-  gap: 7px;
-  height: 30px;
-  padding: 0 12px;
-  background: #ecebe7;
-  border-bottom: 1px solid rgb(0 0 0 / 6%);
-}
-.window__bar i {
-  width: 11px;
-  height: 11px;
-  border-radius: 50%;
-  background: #ff5f57;
-  box-shadow: inset 0 0 0 0.5px rgb(0 0 0 / 15%);
-}
-.window__bar i:nth-child(2) {
-  background: #febc2e;
-}
-.window__bar i:nth-child(3) {
-  background: #28c840;
-}
-.window__bar span {
-  flex: 1;
-  margin-right: 50px;
-  text-align: center;
-  font-size: 12px;
-  color: var(--muted);
-}
 .window__view {
   position: relative;
-  aspect-ratio: 1600 / 1000;
+  aspect-ratio: 1600 / 900;
 }
 .window__view img {
   position: absolute;
@@ -816,17 +787,6 @@ details p {
   }
 }
 
-/* ───────────── use it from claude */
-.video {
-  display: block;
-  width: 100%;
-  height: auto;
-  aspect-ratio: 16 / 9;
-  margin: 16px 0 18px;
-  border-radius: 12px;
-  background: #f3f2ef;
-  box-shadow: 0 0 0 1px var(--line), 0 24px 50px -30px rgba(20, 20, 40, 0.35);
-}
 code {
   font-family: ui-monospace, "SF Mono", Menlo, monospace;
   font-size: 0.92em;

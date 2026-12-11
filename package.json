@@ -1,8 +1,8 @@
 {
-  "name": "outreach-site",
+  "name": "wavely-site",
   "private": true,
   "version": "1.0.0",
-  "description": "Outreach by Manul — the landing page at outreach.manul.si",
+  "description": "Wavely by Manul — the landing page at wavely.manul.si",
   "type": "module",
   "scripts": {
     "dev": "vite",

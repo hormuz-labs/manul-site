@@ -1,15 +1,15 @@
 import { useEffect, useRef, useState } from "react";
 
-// Real screenshots of the Outreach app (public/app/*.webp), in a window frame with tabs.
+// Real screenshots of the Wavely app (public/app/*.webp), in a window frame with tabs.
 // They cycle on their own until someone picks a tab. Captured from the app itself with demo data
 // (made-up people and companies).
 
 const SHOTS = [
-  { id: "queue", label: "Queue", caption: "Every lead that needs you, one at a time: who they are, what they said, and why they fit." },
+  { id: "whatsapp", label: "WhatsApp", caption: "Someone asked a group for what you sell. Wavely scored it 91 and has the reply ready, written from your own case study." },
+  { id: "queue", label: "Queue", caption: "One lead at a time, most pressing first: who they are, what they said, and a reply already drafted." },
   { id: "agent", label: "Agent", caption: "Ask in plain words. It researches, checks with your team, and asks before sending anything." },
-  { id: "whatsapp", label: "WhatsApp", caption: "It reads the groups you pick, flags the messages worth answering, and drafts the reply." },
-  { id: "instagram", label: "Instagram", caption: "Your Instagram DMs and comments, answered from the same desk." },
-  { id: "x", label: "X", caption: "It watches the people you follow on X and drafts replies that add something. You press Reply." },
+  { id: "email", label: "Email", caption: "Your own mailbox, aware of your leads: their stage and local time on every thread." },
+  { id: "instagram", label: "Instagram", caption: "Your Instagram DMs and comments, answered from the same window." },
   { id: "leads", label: "Leads", caption: "The whole pipeline: stages, who holds each person, and when to follow up." },
   { id: "knowledge-base", label: "Knowledge base", caption: "Your offers, case studies and objections. The agent only claims what's in here." },
 ];
@@ -59,20 +59,14 @@ export function Screens() {
       </div>
 
       <div className="window" ref={frame} data-perch>
-        <div className="window__bar" aria-hidden="true">
-          <i />
-          <i />
-          <i />
-          <span>Outreach</span>
-        </div>
         <div className="window__view">
           {SHOTS.map((s, i) => (
             <img
               key={s.id}
               src={`/app/${s.id}.webp`}
-              alt={`Outreach, ${s.label}: ${s.caption}`}
+              alt={`Wavely, ${s.label}: ${s.caption}`}
               width="1600"
-              height="1000"
+              height="900"
               loading={i === 0 ? "eager" : "lazy"}
               decoding="async"
               className={i === current ? "is-current" : undefined}

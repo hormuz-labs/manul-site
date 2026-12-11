@@ -85,7 +85,7 @@ export default function App() {
         <nav className="nav__inner" aria-label="Sections">
           <a className="nav__brand" href="#top">
             <img src="/assets/logo.svg" alt="" width="18" height="18" />
-            <span className="nav__name">outreach.manul.si</span>
+            <span className="nav__name">wavely.manul.si</span>
           </a>
           <div className="nav__links">
             {NAV.map((n) => (
@@ -103,12 +103,12 @@ export default function App() {
         <section id="top" className="hero">
           <h1 className="title" data-perch>
             <img className="title__logo" src="/assets/logo.svg" alt="" width="26" height="26" />
-            Outreach <span className="title__note">by manul</span>
+            Wavely <span className="title__note">by manul</span>
           </h1>
 
-          <Flow line={0}>does the boring part of outreach, so you can do the talking.</Flow>
+          <Flow line={0}>finds people asking for what you sell, and has the reply ready.</Flow>
           <Flow line={1}>
-            finds the right people, writes in <span className="u">your</span> voice, and never contacts anyone twice.
+            writes from what you <span className="u">actually</span> offer, asks before it sends, and never contacts anyone twice.
           </Flow>
           <Flow line={2}>
             one app for <Brand kind="li">LinkedIn</Brand>, <Brand kind="wa">WhatsApp</Brand>, <Brand kind="mail">Email</Brand>,{" "}
@@ -127,10 +127,10 @@ export default function App() {
 
           <blockquote className="quote" data-perch>
             <p>
-              you tell Outreach who you want to reach. it researches each person, drafts the message the way you'd write it, and{" "}
+              someone asks a WhatsApp group for exactly what you do. Wavely notices, scores it, drafts the answer from your own case studies, and{" "}
               <b>asks before sending anything</b>.
             </p>
-            <p>it remembers who's been contacted, by whom, and when to follow up. nobody falls through the cracks, and nobody gets the same message twice.</p>
+            <p>it remembers who's been contacted, by whom, and when to follow up. your team shares one lead list, so nobody falls through the cracks and nobody gets the same message twice.</p>
           </blockquote>
 
           {/* the real app, with demo data */}
@@ -149,16 +149,16 @@ export default function App() {
               <b>researches every new lead.</b> who they are, what the company does, why now, and the angle to open with, written into the lead's notes.
             </li>
             <li>
-              <b>watches your WhatsApp groups.</b> only the groups you pick. it spots jobs, contracts and questions you could answer, and drafts a reply.
+              <b>watches your WhatsApp groups.</b> only the groups you pick. each message worth answering becomes an opportunity with a score, a reason and a drafted reply.
             </li>
             <li>
-              <b>sorts your inbox.</b> replies from leads are read, sorted and answered in draft; follow-up dates set themselves.
+              <b>works in your own mailbox.</b> emails from leads carry their stage and local time, replies are drafted for you, and everything is logged on the lead.
             </li>
             <li>
               <b>knows your business.</b> your offers, prices, case studies and objections live in a knowledge base. it only states facts that are in there.
             </li>
             <li>
-              <b>keeps a team honest.</b> each person exists once, one teammate claims them, and a do-not-contact list nobody can get around.
+              <b>keeps a team honest.</b> each person exists once, one teammate claims them, and a do-not-contact list nobody (and no agent) can get around.
             </li>
           </ul>
         </section>
@@ -181,7 +181,7 @@ export default function App() {
             <li>
               <span className="n">3</span>
               <span>
-                <b>let it work, you approve.</b> it drafts, you send. or switch on autonomous mode once you trust it.
+                <b>let it work, you approve.</b> it drafts, you send. automatic replies and autonomous mode are off until you switch them on.
               </span>
             </li>
           </ol>
@@ -191,39 +191,27 @@ export default function App() {
         <section id="claude">
           <h2 data-perch>use it from claude</h2>
           <p>
-            already work in Claude Code? add the Outreach plugin and ask Claude in plain words. it uses your lead list, mailbox,
-            knowledge base and LinkedIn through the app, and every send still waits for your yes in Outreach.
+            already work in Claude? connect it to Wavely with one click. Claude Code, Claude Desktop, ChatGPT, Codex and Cursor get the same tools as
+            Wavely's own agent: your lead list, mailbox, knowledge base and LinkedIn. every send still waits for your yes in Wavely.
           </p>
-          <video
-            className="video"
-            src="/video/outreach-with-claude.mp4"
-            poster="/video/outreach-with-claude.jpg"
-            controls
-            playsInline
-            preload="none"
-            width="1920"
-            height="1080"
-            aria-label="Video: how to connect Outreach to Claude Code and use it"
-          />
           <ol className="steps">
             <li>
               <span className="n">1</span>
               <span>
-                <b>open Outreach</b> and finish setup. keep it open while you use Claude.
+                <b>open Wavely</b> and finish setup. keep it open while you use Claude.
               </span>
             </li>
             <li>
               <span className="n">2</span>
               <span>
-                <b>add the plugin</b> to Claude Code:
-                <code className="cmd">claude plugin marketplace add hormuz-labs/manul-site</code>
-                <code className="cmd">claude plugin install outreach@manul</code>
+                <b>connect it</b> in Setup › <i>Claude and other AI assistants</i>: press Connect next to your assistant. any other assistant with MCP
+                support works by pasting the settings shown there.
               </span>
             </li>
             <li>
               <span className="n">3</span>
               <span>
-                <b>check it's connected</b> with <code>/mcp</code>, then ask: “which of my leads replied and need a follow-up?”
+                <b>just ask</b>: “which of my leads replied and need a follow-up?”
               </span>
             </li>
           </ol>
@@ -231,22 +219,25 @@ export default function App() {
 
         {/* ───────────── privacy */}
         <section id="privacy">
-          <h2 data-perch>your data stays yours</h2>
+          <h2 data-perch>your name is on every message</h2>
           <ul className="list">
             <li>
-              <b>it lives on your computer.</b> leads, messages and your knowledge base are kept in a database inside the app, not in our cloud.
+              <b>it asks before it sends.</b> LinkedIn invites and messages wait for you and count against a daily limit you set. questions about money,
+              times or commitments always come to you.
             </li>
             <li>
-              <b>backed up daily.</b> automatic backups, plus a copy to Dropbox or iCloud Drive if you like. moving to a new computer is one file.
+              <b>mail goes from your own mailbox.</b> it connects to the provider you already use. nothing is sent from our servers in your name.
             </li>
             <li>
-              <b>keys in your keychain.</b> passwords and API keys are encrypted by your operating system and never shown again.
+              <b>only the WhatsApp groups you pick.</b> private chats and other groups are dropped unread. you never show as online and no read receipts go
+              out.
             </li>
             <li>
-              <b>works offline.</b> no internet for a few days? it keeps working, and checks in when you're back.
+              <b>keys in your keychain.</b> passwords and API keys are encrypted by your operating system. you sign in to LinkedIn yourself, once.
             </li>
             <li>
-              <b>your AI, your choice.</b> bring your own Google key, or use the AI credits included with your plan.
+              <b>one shared memory for the team.</b> leads and the knowledge base live on your team's server, so everyone, and every agent, works from the
+              same facts.
             </li>
           </ul>
         </section>
@@ -255,7 +246,7 @@ export default function App() {
         <section id="deal">
           <h2 data-perch>pay once, keep it</h2>
           <p>
-            Outreach is launching as a <b>lifetime deal on AppSumo</b>. one payment, every update, no monthly fee. plans differ by how many computers, how
+            Wavely is launching as a <b>lifetime deal on AppSumo</b>. one payment, every update, no monthly fee. plans differ by how many computers, how
             much daily LinkedIn and WhatsApp it handles, and how many AI credits are included.
           </p>
           <div className="cta">
@@ -288,17 +279,17 @@ export default function App() {
           {[
             [
               "will it get my LinkedIn or WhatsApp account in trouble?",
-              "Outreach keeps a daily limit on LinkedIn invites and messages, waits between WhatsApp replies, and asks before it sends unless you switch that off. still, LinkedIn and WhatsApp don't love automation and can restrict accounts that behave like bots. go slow, and keep a human eye on it.",
+              "Wavely keeps a daily limit on LinkedIn invites and messages, waits between WhatsApp replies, and asks before it sends unless you switch that off. still, LinkedIn and WhatsApp don't love automation and can restrict accounts that behave like bots. go slow, and keep a human eye on it.",
             ],
             [
               "do I need a server or any technical setup?",
-              "no. on your own, everything runs inside the app on your computer. teams can share one team server so nobody contacts the same person twice; that part is optional.",
+              "no. install the app and open your activation link. there's nothing to host or run yourself.",
             ],
             [
               "which AI does it use?",
               "Google's Gemini. bring your own key from Google AI Studio, or use the AI credits included with your plan. it tells you clearly when a key stops working or credits run out.",
             ],
-            ["what happens to my data if I stop using it?", "it's yours, on your computer. save a backup file any time, and uninstalling keeps your data folder."],
+            ["where is my data?", "your leads and knowledge base are shared with your team through the team server. your mail stays in your own mailbox, and your passwords and keys stay in your computer's keychain."],
             ["can I use it on more than one computer?", "yes, depending on your plan. sign one computer out in Setup to free its place for another."],
             ["what if it's not for me?", "AppSumo deals come with a refund window: 60 days unless the deal page says otherwise."],
           ].map(([q, a]) => (
@@ -309,14 +300,14 @@ export default function App() {
           ))}
         </section>
 
-        <p className="ps">p.s. the best outreach doesn't feel like outreach. that's the whole idea.</p>
+        <p className="ps">p.s. the best outreach doesn't feel like outreach. it feels like answering someone who asked. that's the whole idea.</p>
       </main>
 
       {/* ───────────── footer + meadow */}
       <footer className="footer">
         <div className="footer__links">
           <span className="footer__brand">
-            <img src="/assets/logo.svg" alt="" width="14" height="14" /> Outreach <span className="muted">by Manul</span>
+            <img src="/assets/logo.svg" alt="" width="14" height="14" /> Wavely <span className="muted">by Manul</span>
           </span>
           <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>
           <a href="https://manul.si">manul.si</a>
