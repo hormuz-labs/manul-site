@@ -720,10 +720,16 @@ details p {
 .butterfly[data-state="flying"] {
   --flap: 0.11s;
 }
+.butterfly[data-state="gliding"] {
+  --flap: 0.45s;
+  --open: 6deg;
+  --shut: 22deg;
+}
 .butterfly[data-state="landing"] {
   --flap: 0.2s;
 }
 .butterfly[data-state="resting"] {
+  filter: drop-shadow(0 1px 1.5px rgb(40 30 10 / 22%));
   --flap: 1.4s;
   --open: 0deg;
   --shut: 55deg;
